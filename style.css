@@ -54,3 +54,11 @@ footer.site{
   padding:8px 20px; border-radius:999px; margin-top:8px;
 }
 .btn:hover{background:var(--amber); color:#12100d; text-decoration:none}
+header.hero{padding:72px 20px 40px}
+.hero-sign{color:var(--amber); letter-spacing:.6em; font-size:.85rem; margin:0 0 10px}
+.hero-copy{color:var(--ink2); line-height:2.1; margin:14px auto 10px; max-width:640px}
+ul.shelf{list-style:none; padding:0; margin:10px 0}
+ul.shelf li{
+  background:var(--bg2); border:1px solid var(--line); border-radius:8px;
+  padding:12px 16px; margin:10px 0;
+}
