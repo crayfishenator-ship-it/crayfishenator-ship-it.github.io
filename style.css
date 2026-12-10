@@ -62,3 +62,54 @@ ul.shelf li{
   background:var(--bg2); border:1px solid var(--line); border-radius:8px;
   padding:12px 16px; margin:10px 0;
 }
+/* --- 華やか版トップ（2026-12-10） --- */
+.hero-visual{
+  position:relative; max-width:1080px; margin:0 auto;
+  border-bottom:1px solid var(--line);
+}
+.hero-visual img{
+  width:100%; height:auto; display:block;
+  max-height:520px; object-fit:cover; object-position:center 38%;
+}
+.hero-visual::after{
+  content:""; position:absolute; inset:0;
+  background:linear-gradient(to bottom, rgba(10,8,5,.28), rgba(10,8,5,0) 30%, rgba(10,8,5,0) 55%, rgba(18,16,13,.92));
+  pointer-events:none;
+}
+.hero-plate{
+  position:absolute; left:50%; bottom:26px; transform:translateX(-50%);
+  width:min(680px, 88%); text-align:center; z-index:2;
+  background:rgba(14,11,8,.72); border:1px solid var(--amber);
+  outline:1px solid rgba(217,164,65,.45); outline-offset:5px;
+  padding:20px 26px 16px; backdrop-filter:blur(2px);
+}
+.hero-plate h1{margin:0; font-size:2.6rem; color:var(--ink)}
+.hero-plate h1 .accent{color:var(--amber)}
+.hero-plate .hero-sign{margin:0 0 4px}
+.hero-plate .hero-copy{margin:8px auto 4px; font-size:.95rem}
+.hero-vtext{
+  position:absolute; top:22px; right:26px; z-index:2;
+  writing-mode:vertical-rl; letter-spacing:.35em;
+  color:#f3e5c3; font-family:"Hiragino Mincho ProN","Yu Mincho",serif;
+  font-size:1.02rem; text-shadow:0 1px 8px rgba(0,0,0,.85);
+}
+@media(max-width:640px){ .hero-vtext{display:none} .hero-plate h1{font-size:2rem} }
+h2.sec{
+  display:flex; align-items:center; gap:14px; border-left:none; padding-left:0;
+}
+h2.sec::before,h2.sec::after{
+  content:""; height:1px; flex:1;
+  background:linear-gradient(to right, transparent, var(--amber), transparent);
+}
+.card,.cast,ul.shelf li{
+  box-shadow:0 6px 18px rgba(0,0,0,.45);
+  transition:transform .25s ease, box-shadow .25s ease;
+}
+.card:hover,.cast:hover{transform:translateY(-3px); box-shadow:0 12px 26px rgba(0,0,0,.55)}
+.card img.thumb,.cast img{border:1px solid rgba(217,164,65,.35)}
+.stamp{
+  display:inline-block; background:#9c3030; color:#f7ead2;
+  font-family:"Hiragino Mincho ProN","Yu Mincho",serif;
+  padding:1px 10px; border-radius:4px; transform:rotate(-2deg);
+  font-size:.85rem; letter-spacing:.2em; margin-left:10px; vertical-align:middle;
+}
