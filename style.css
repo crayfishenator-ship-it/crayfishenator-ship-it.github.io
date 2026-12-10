@@ -113,3 +113,7 @@ h2.sec::before,h2.sec::after{
   padding:1px 10px; border-radius:4px; transform:rotate(-2deg);
   font-size:.85rem; letter-spacing:.2em; margin-left:10px; vertical-align:middle;
 }
+.cast img{
+  width:82%; margin:2px auto 0; aspect-ratio:1/1; object-fit:cover;
+  border-radius:50%; border:2px solid rgba(217,164,65,.6);
+}
