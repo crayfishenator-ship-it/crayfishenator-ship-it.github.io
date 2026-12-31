@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>カフェ蹇蹇より、年末のご挨拶 ― 2026年12月31日</title>
+</head>
+<body>
+<p style="text-align:center;padding:12px;"><a href="./">← カフェ蹇蹇トップへ戻る</a></p>
+<style>
+/* Bloggerのデフォルトテーマによる「真っ白な巨大余白バグ」を完全に駆逐 */
+.snippet-thumbnail-container,
+.snippet-thumbnail,
+.snippet-thumbnail-wrapper,
+.snippet-thumbnail-container-outer,
+.post-header-container,
+.post-header-container-outer,
+.post-header-container-inner,
+.post-header-container.header-image,
+.post-header-image,
+.post-header-image-container,
+.post-header-image-wrapper,
+.header-image-wrapper,
+.header-image-container,
+.header-image-bg,
+.post-featured-image,
+.post-featured-image-container,
+.featured-image-wrapper,
+.featured-image-container,
+.post-image-container,
+.post-image-wrapper,
+.post-media-container,
+.post-media,
+.post-thumbnail,
+.post-thumbnail-container,
+.post-thumbnail-wrapper,
+.post-thumbnail-link,
+.post-hero,
+.post-hero-image,
+.hero-image,
+.hero-container,
+.fancy-thumbnail,
+.feed-card-image,
+.card-photo,
+.card-header-image,
+.item-thumbnail,
+.bp-thumbnail,
+.thumbnail-container,
+.post_thumbnail,
+.post-cover,
+.post-content-container.post-header {
+display: none!important;
+height: 0!important;
+min-height: 0!important;
+max-height: 0!important;
+padding: 0!important;
+margin: 0!important;
+border: none!important;
+background: none!important;
+box-shadow: none!important;
+}
+
+/* カフェ蹇蹇 決戦編 ダークテーマCSS */
+body,.bg-photo,.bg-photo-container,.bg-image,.background-image,.custom-background,.body-outer {
+background-image: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBf_OULJPUHb7pEfRUMAitpnL-TJDHA_BevpNkMAVz1sB1nWlEVfwNXY2TDoSsd46RJoWTYl_SAnCnONoq-FJ8E86P84p2M6uKtnD0uDf5m4Yss6Rsn7VXOFmRZp0zmS2c_jQ1ewMjh5w-rJaa4kxK22oC2q-flT_gXqhEmkLgNKc18SJw4VWxq8ldbA/s1600/215041fgsdl.jpg')!important;
+background-attachment: fixed!important;
+background-size: cover!important;
+background-color: #0f0f12!important;
+background-repeat: no-repeat!important;
+background-position: center!important;
+}
+
+.kekken-blog-container {
+background-color: rgba(15, 15, 18, 0.95)!important;
+color: #e0e0e6!important;
+font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif;
+line-height: 1.8;
+padding: 25px;
+border-radius: 12px;
+max-width: 800px;
+margin: 30px auto;
+box-sizing: border-box;
+border: 3px solid #1a1a24;
+box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+}
+
+.kekken-blog-container h2 {
+color: #ffd700;
+border-bottom: 2px solid #ff453a;
+padding-bottom: 8px;
+margin-top: 35px;
+font-size: 22px;
+text-shadow: 2px 2px 0px rgba(0,0,0,0.8);
+}
+
+.kekken-blog-container h3 {
+color: #64d2ff;
+margin-top: 30px;
+font-size: 18px;
+border-left: 5px solid #64d2ff;
+padding-left: 10px;
+}
+
+/* タブシステム */
+.kekken-tab-nav {
+display: flex;
+gap: 8px;
+margin-bottom: 25px;
+border-bottom: 2px solid #3a3a4c;
+padding-bottom: 5px;
+}
+
+.tab-btn {
+background: #1c1c24;
+border: 2px solid #3a3a4c;
+border-bottom: none;
+color: #a0a0ab;
+padding: 12px 24px;
+border-radius: 8px 8px 0 0;
+cursor: pointer;
+font-weight: bold;
+font-size: 15px;
+transition: all 0.3s ease;
+outline: none;
+}
+
+.tab-btn.active {
+background: #ff453a;
+border-color: #ff453a;
+color: #fff;
+box-shadow: 0 -4px 10px rgba(255, 69, 58, 0.3);
+}
+
+.tab-btn:hover:not(.active) {
+background: #2a2a36;
+color: #ffd700;
+}
+
+.tab-content {
+display: none;
+}
+
+.tab-content.active {
+display: block;
+animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+from { opacity: 0; transform: translateY(5px);}
+to { opacity: 1; transform: translateY(0);}
+}
+
+/* 登場人物紹介カード */
+.characters-intro-grid {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+gap: 15px;
+margin: 25px 0;
+}
+
+.char-card {
+background-color: #1c1c24;
+border: 2px solid #3a3a4c;
+border-radius: 8px;
+padding: 12px;
+display: flex;
+align-items: center;
+gap: 12px;
+box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+transition: transform 0.2s;
+}
+
+.char-card:hover {
+transform: translateY(-2px);
+border-color: #ffd700;
+}
+
+.char-card-img {
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+flex-shrink: 0;
+width: 50px;
+height: 50px;
+border: 2px solid #3a3a4c;
+border-radius: 4px;
+image-rendering: pixelated;
+}
+
+.char-card-info {
+display: flex;
+flex-direction: column;
+width: 100%;
+}
+
+.char-card-name {
+display: block!important;
+font-family: 'Hiragino Mincho ProN', 'Yu Mincho', serif!important;
+font-size: 16px!important;
+font-weight: 800!important;
+letter-spacing: 1.5px!important;
+margin-bottom: 6px!important;
+padding: 2px 6px!important;
+border-left: 4px solid currentColor!important;
+background: rgba(0, 0, 0, 0.35)!important;
+border-radius: 2px!important;
+text-shadow: 1px 1px 3px rgba(0,0,0,0.9)!important;
+}
+
+.char-card-desc {
+display: block!important;
+font-size: 11px;
+color: #a0a0ab;
+line-height: 1.4;
+margin-top: 2px;
+}
+
+/* キャラクター吹き出しシステム */
+.say-row {
+display: flex;
+align-items: flex-start;
+margin: 20px 0;
+width: 100%;
+}
+
+.avatar-box {
+display: flex;
+flex-direction: column;
+align-items: center;
+margin-right: 15px;
+min-width: 65px;
+text-align: center;
+}
+
+.avatar-img {
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+display: block;
+width: 55px;
+height: 55px;
+border: 3px solid #3a3a4c;
+border-radius: 6px;
+background-color: #1c1c24;
+box-shadow: 3px 3px 0px #000;
+image-rendering: pixelated;
+}
+
+.avatar-name {
+font-size: 11px;
+font-weight: bold;
+margin-top: 6px;
+text-shadow: 1px 1px 2px #000;
+}
+
+.bubble {
+position: relative;
+background-color: #1c1c24;
+border: 2px solid #3a3a4c;
+border-radius: 8px;
+padding: 12px 18px;
+color: #e0e0e6;
+max-width: 80%;
+box-shadow: 3px 3px 0px rgba(0,0,0,0.3);
+}
+
+.bubble::after {
+content: '';
+position: absolute;
+left: -8px;
+top: 18px;
+width: 0;
+height: 0;
+border-top: 6px solid transparent;
+border-bottom: 6px solid transparent;
+border-right: 8px solid #1c1c24;
+}
+
+.bubble::before {
+content: '';
+position: absolute;
+left: -10px;
+top: 17px;
+width: 0;
+height: 0;
+border-top: 7px solid transparent;
+border-bottom: 7px solid transparent;
+border-right: 10px solid #3a3a4c;
+z-index: -1;
+}
+
+.bubble p {
+margin: 0;
+font-size: 14px;
+}
+
+.monologue {
+font-style: italic;
+color: #a0a0ab;
+font-size: 13px!important;
+margin-top: 6px!important;
+display: block;
+border-left: 2px dashed #444;
+padding-left: 8px;
+}
+
+/* 傾向・データボックス */
+.result-box {
+background-color: #161b22;
+border: 2px solid #58a6ff;
+border-radius: 8px;
+padding: 15px;
+margin: 15px 0;
+}
+
+.result-title {
+font-weight: bold;
+font-size: 15px;
+margin-bottom: 8px;
+display: flex;
+align-items: center;
+}
+
+.divination-box {
+background-color: #1b1622;
+border: 2px solid #bf5af2;
+border-radius: 8px;
+padding: 18px;
+margin: 20px 0;
+}
+
+.divination-title {
+font-weight: bold;
+color: #da8fff;
+font-size: 16px;
+margin-bottom: 10px;
+border-bottom: 1px dashed #bf5af2;
+padding-bottom: 6px;
+}
+
+.divination-list {
+margin: 0;
+padding-left: 20px;
+}
+
+.divination-list li {
+margin-bottom: 6px;
+}
+
+.summary-card {
+background-color: #1a1a24;
+border: 2px solid #ffd700;
+border-radius: 10px;
+padding: 20px;
+margin: 25px 0;
+box-shadow: 0 4px 15px rgba(255, 215, 0, 0.15);
+}
+
+.summary-title {
+color: #ffd700;
+font-size: 18px;
+font-weight: bold;
+border-bottom: 1px dashed #ffd700;
+padding-bottom: 8px;
+margin-top: 0;
+margin-bottom: 15px;
+text-align: center;
+}
+
+.summary-grid {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+gap: 12px;
+}
+
+.summary-item {
+background-color: #121218;
+border: 1px solid #3a3a4c;
+border-radius: 6px;
+padding: 10px 14px;
+font-size: 13px;
+}
+
+.warning-box {
+border: 2px dashed #bf5af2;
+background-color: #1a0f2b;
+padding: 15px;
+border-radius: 8px;
+margin-top: 40px;
+font-size: 12px;
+color: #d3bfff;
+}
+
+.warning-title {
+font-weight: bold;
+color: #da8fff;
+margin-bottom: 5px;
+display: flex;
+align-items: center;
+}
+
+@media (max-width: 600px) {
+.say-row {
+flex-direction: column!important;
+align-items: flex-start!important;
+}
+
+.avatar-box {
+flex-direction: row!important;
+align-items: center!important;
+margin-right: 0!important;
+margin-bottom: 8px!important;
+min-width: auto!important;
+gap: 10px!important;
+}
+
+.avatar-img {
+width: 36px!important;
+height: 36px!important;
+border-width: 2px!important;
+}
+
+.avatar-name {
+margin-top: 0!important;
+font-size: 12px!important;
+}
+
+.bubble {
+max-width: 100%!important;
+width: 100%!important;
+box-sizing: border-box!important;
+padding: 10px 14px!important;
+}
+
+.bubble::after {
+left: 15px!important;
+top: -8px!important;
+border-top: none!important;
+border-bottom: 8px solid #1c1c24!important;
+border-right: 6px solid transparent!important;
+border-left: 6px solid transparent!important;
+}
+
+.bubble::before {
+left: 14px!important;
+top: -10px!important;
+border-top: none!important;
+border-bottom: 10px solid #3a3a4c!important;
+border-right: 7px solid transparent!important;
+border-left: 7px solid transparent!important;
+}
+}
+
+/* アバター画像定義 */
+.avatar-img,.char-card-img {
+background-size: cover!important;
+background-position: center!important;
+background-repeat: no-repeat!important;
+}
+.avatar-komura {
+background-image: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQ00XheW97TSM1nhye8vEZBsPZ25dV75S88l66Jwwd_iXBXgMUV9U43_9KKbueSf5QvID_MbNkcPIGxvXcgEd3ZFX2gwVX2_59BX2_9yU-K1Z3aqTKdFbavHM7jRahlN42S7_jZfpszNoanQmvh_G80xchlB9B9kYzksZxgbKmvZmHMErOX10V9ShuHg/s320/komura-futuu.png')!important;
+}
+.avatar-mutsu {
+background-image: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIo7P2jnd2aM4hG_HhvrHJjlDsxRva8r6Bf8M73EhXpcMJJJNiz-OdYU5YMufrjIinjY-0B0A5EW_38ICp7fxBStr3D560i8u0uQtQJ60rkwX6y841nFgSJVmkzWKRCJl2pHhvEgCZhXjz38FEZOvE1Jj52uGieTWZAusGu6gRzOtohnSOxlO9aCqqUA/s320/mutu-futuu.png')!important;
+}
+.avatar-ryoko {
+background-image: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEju7_hIt1nuecwTIGEVZjaIJc5dloD0HvM2AeGw_1p2GkDHL91jLiJb9SUvRpPOpXruFBVdUbqYCY5E2EZX3Q5Vt9s7vWZ3ovB_sBfjETiBqkRbXyQhatQNtI05R7NwqDCrhXGNUU86FHLfkDP16Xfv9zXSW0FQyccL2CkBlzskeziq0unDC-UGj7SwTg/s320/ryoko-futuu.png')!important;
+}
+.avatar-mati {
+background-image: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUwxYJfoq53XIqLD0ZGKqGQMZ6rHnZcRnfrcPCtmHP67D8cGbWcNk8Rfm1AcZ2mbNkrBsq-JzMKIwjL71yYYITARF0YB6oOlzdQ2oBoL-_NutwiEU6tcqkW65prTH1PH1la6c4dHLHGjWf8ba8SSnq7Xkk2IocfdWX2vzk-8vCSt2Wc-_DQifCYUSlEQ/s320/mati-futuu.png')!important;
+}
+.avatar-akira {
+background-image: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhg4vzhQk_K2cBb7jl30GgY3w2wJVeHGlCZsVSP3V2o153hkPJPT8otMeRO41dMkRP0PbdaxjFE-owwlb7X0jsFgxyz0fGjZC9fQu1wwdPs6xvO7PFVBtAL10iUfPqoKMraxHlfNp8oZHPeBNte3LjAiRook0xJyp9ZA0wiqsMzxUZmLoOIXI0BVfwD1g/s320/akira-futuu.png')!important;
+}
+.avatar-master {
+background-image: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOsHe1A56lrEvn021CB5RHqRUPmK23g0zi1PtjK8Fiqjp2HocLuj-k2dhf9fXZSHLwwPx5zvS7i9CFQEFgnyCKtTuhAQe4dl56EvS2aTh9MEd5q4JGZJdLJl1RbOGP6-34xWuB7F87IOnepMJzlspqPVuyc8Jn-TuWJ4J50pSgt82nl156rzUHxudgGw/s1024/icon_master_pixel_v2.jpg')!important;
+}
+  .avatar-ito {
+    background-image: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZ9urdZp8NiP4CVEdZJxBviIILzbhEFGntQWCWJSV2OFEdk7AcwdvGBABpamFnPepwlEbCicJutfSzL8JePDFhXQdPRT3OT0ROnHFz7UNgMmBHRoSef_870WXG-e2vzMKalC1nZfXTbOQL8C1y780Aw6MeywKaFMj7BNhHfwjYIbYxLISNNuhHS_qf2w/s1600/ito.png') !important;
+  }
+
+/* JC2026追加: 外国馬タブの表 */
+.kekken-blog-container table { border-collapse: collapse; width: 100%; margin: 15px 0; font-size: 13px; }
+.kekken-blog-container th, .kekken-blog-container td { border: 1px solid #3a3a4c; padding: 6px 8px; text-align: left; }
+.kekken-blog-container th { background: #1c1c24; color: #ffd700; }
+</style>
+<div class="kekken-blog-container">
+<h2>☕ カフェ蹇蹇より、年末のご挨拶</h2>
+<p>2026年も、カフェ蹇蹇の馬券日記にお付き合いいただき、ありがとうございました。年の瀬に、面々から一言ずつご挨拶を申し上げます。</p>
+<div class="say-row">
+<div class="avatar-box"><div class="avatar-img avatar-komura" role="img" aria-label="小村 寿太郎"></div><span class="avatar-name" style="color: #64d2ff;">小村 寿太郎</span></div>
+<div class="bubble"><p>「今年は重賞140レース、全部の記録を付け切りました。外れた馬券のほうが多かったですけど、読んでくださる方がいるから続けられました。ありがとうございます」</p></div>
+</div>
+<div class="say-row">
+<div class="avatar-box"><div class="avatar-img avatar-mutsu" role="img" aria-label="陸奥 宗光"></div><span class="avatar-name" style="color: #ff453a;">陸奥 宗光</span></div>
+<div class="bubble"><p>「ふん、礼を言うのは俺の柄ではないが……今年はフォーエバーヤングという馬の、最後の走りまで見届けることができた。あの記事を読んでくださった皆様に、感謝する」</p></div>
+</div>
+<div class="say-row">
+<div class="avatar-box"><div class="avatar-img avatar-mati" role="img" aria-label="町・亮子"></div><span class="avatar-name" style="color: #ffd700;">町・亮子</span></div>
+<div class="bubble"><p>「私たちは今年、ささやかながらプラスで終われました。来年も無理のない馬券で、楽しくやっていきますね」</p></div>
+</div>
+<div class="say-row">
+<div class="avatar-box"><div class="avatar-img avatar-ito" role="img" aria-label="伊藤 博文"></div><span class="avatar-name" style="color: #af52de;">伊藤 博文</span></div>
+<div class="bubble"><p>「記録とは、読む者がいて初めて歴史になる。今年も検証にお付き合いいただき、感謝する。来年も調査と検証を怠らん所存である」</p></div>
+</div>
+<div class="say-row">
+<div class="avatar-box"><div class="avatar-img avatar-akira" role="img" aria-label="アキラ"></div><span class="avatar-name" style="color: #7ee787;">アキラ</span></div>
+<div class="bubble"><p>「台帳、今年分は全部付け終わりました。来年も数字は正直に付けていきますね」</p></div>
+</div>
+<div class="say-row">
+<div class="avatar-box"><div class="avatar-img avatar-master" role="img" aria-label="マスター"></div><span class="avatar-name" style="color: #ff9f0a;">マスター</span></div>
+<div class="bubble"><p>「……今年は、観る年でしたね。来年も、どうぞお立ち寄りください」</p></div>
+</div>
+<p>来年も、カフェ蹇蹇をよろしくお願いします。</p>
+<p style="text-align: right;">2026年12月31日　カフェ蹇蹇一同</p>
+
+<div class="warning-box">
+<div class="warning-title">⚠️ お断り</div>
+<p>この記事は、カフェ蹇蹇の面々によるギャグであり、お遊びの読み物です。作中の買い目は物語の中の遊びであって、実際の馬券購入を勧めるものではありません。馬券の購入は、個人の判断と責任において行ってください。</p>
+</div>
+
+</div>
+
+<p style="text-align:center;padding:24px;"><a href="./">← カフェ蹇蹇トップへ戻る</a>　｜　<a href="https://jutamune-bakendiary.blogspot.com/2026/12/blog-post_30.html">ブログ版で読む</a></p>
+</body>
+</html>
